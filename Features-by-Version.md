@@ -1,6 +1,15 @@
 <img src="https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/images/blue-ball.jpg" width="50">
 
 ### Features by Version
+
+**V3.03 - Jan 9, 2019** _(Beta)_
+
+* Converted all weather/location API calls from depreciated Weather Underground API's to SmartThings Supported Weather/locational API's.
+* Changed current Weather Icons to SmartThings TWC
+* Added additional description & units verbiage to "Recently" events
+* Added Moon Lunar Day & phase to Weather Tiles
+* Improved Weather Alerts to handle multiple alerts.
+* Added longitude & latitude in display for alerts
  
 **V3.02 - Jan 7, 2019**
 
