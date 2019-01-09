@@ -7,7 +7,6 @@
 * Converted all weather/location API calls from depreciated Weather Underground API's to SmartThings Supported Weather/locational API's.
 * Changed current Weather Icons to SmartThings TWC
 * Eliminated the need for a duplicate separate 'Refresh' tile.  A manual Tile Refresh can be manually activated on the tile labeled 'Refresh N mins' where N is an integer.
-* Added additional description & units verbiage to "Recently" events
 * Added Moon Lunar Day & phase to Weather Tiles
 * Improved Weather Alerts to handle multiple alerts.
 * Added longitude & latitude in display for alerts
