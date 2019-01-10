@@ -2,7 +2,7 @@
 
 ### Features by Version
 
-**V3.03 - Jan 9, 2019** _(Beta)_
+**V3.03 - Jan 10-12, 2019** _(Beta)_
 
 * Converted all weather/location API calls from depreciated Weather Underground API's to SmartThings Supported Weather/locational API's.
 * Changed current Weather Icons to SmartThings TWC
