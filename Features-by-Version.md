@@ -4,12 +4,13 @@
 
 **V3.03 - Jan 10-12, 2019** _(Beta)_
 
-* Converted all weather/location API calls from depreciated Weather Underground API's to SmartThings Supported Weather/locational API's.
-* Changed current Weather Icons to SmartThings TWC
-* Eliminated the need for a duplicate separate 'Refresh' tile.  A manual Tile Refresh can be manually activated on the tile labeled 'Refresh N mins' where N is an integer.
-* Added Moon Lunar Day & phase to Weather Tiles
+* Converted all weather/location API calls to SmartThings supported TWC Weather/locational API's.  The depreciated API calls to Weather Underground will begin to fail.  _Note:  Version 2 of this application will not be migrated to TWC API's, it is recommended that you upgrade to V3 of STAmbientWeather to avoid severe errors._
+* Changed current Weather Icons to SmartThings TWC API icons
+* Eliminated the need for a duplicate separate 'Refresh' tile.  A manual Refresh of your data can be activated by tapping on the tile labeled 'Refresh N mins' where N is an integer which reflects the interval of auto refreshing that was selected in the application preferences.
+* Added Moon Lunar Day & Phase to Weather Tiles
 * Improved Weather Alerts to handle multiple alerts.
 * Added longitude & latitude in display for alerts
+* Added logic to avoid severe errors caused by reduced features/functionality Ambient Weather displays, like the Ambient Model WS-8482.  This model weather station has inside temperature and outside temp/humidity capabilities, and supports up to six (6) additional temperature and humidity sensors (TX-3110B) for a total of seven. 
  
 **V3.02 - Jan 7, 2019**
 
