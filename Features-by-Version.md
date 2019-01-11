@@ -2,12 +2,14 @@
 ***
 **V3.03 - Jan 11, 2019**
 
-**Required Files in your SmartThings IDE Repository**
+**Required Files in your SmartThings IDE Repository**  _(Use 'Update from Repo' to update the following files)_
 
-| IDE Repository    | Filename |
-|-------------------|----------|
-| My SmartApps      | kurtsanders : Ambient Weather Station Service Manager V3 **(Updated)**  |
-| My Device Handler | kurtsanders : Ambient Weather Station V3 **(Updated)** <br>kurtsanders : Ambient Weather Station V3 No Color Tiles **(Updated)** <br>kurtsanders : Ambient Weather Station Remote Sensor V3 **(No Changes)**|
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station Service Manager V3 | **Updated**  |
+| My Device Handler | kurtsanders : Ambient Weather Station V3 | **Updated** |
+| My Device Handler | kurtsanders : Ambient Weather Station V3 No Color Tiles | **Updated** |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor V3 | No Change |
 
 
 1.  Converted all weather/location API calls to SmartThings supported TWC Weather/locational API's.  The depreciated API calls to Weather Underground will begin to fail. 
