@@ -11,7 +11,8 @@ _Note:  Version 2 of this application will not be migrated to TWC API's, it is r
 4.  Added Moon Lunar Day & Phase to Weather Tiles
 5. Improved Weather Alerts to handle multiple alerts.
 6. Added longitude & latitude in display for alerts
-7. Added logic to avoid severe errors caused by reduced features/functionality Ambient Weather displays, like the Ambient Model WS-8482.  This model weather station has inside temperature and outside temp/humidity capabilities, and supports up to six (6) additional temperature and humidity sensors (TX-3110B) for a total of seven. 
+7. Added logic to avoid severe errors caused by reduced features/functionality Ambient Weather displays, like the Ambient Model WS-8482.  This model weather station has inside temperature and outside temp/humidity capabilities, and supports up to six (6) additional temperature and humidity sensors (TX-3110B) for a total of seven.
+8. Several performance optimizations 
  
 **V3.02 - Jan 7, 2019**
 
