@@ -5,8 +5,8 @@
 **V3.03 - Jan 10-12, 2019** _(Beta)_
 
 1.  Converted all weather/location API calls to SmartThings supported TWC Weather/locational API's.  The depreciated API calls to Weather Underground will begin to fail. 
-_Note:  Version 2 of this application will not be migrated to TWC API's, it is recommended that you upgrade to V3 of STAmbientWeather to avoid severe runtime errors._
-2. Changed current Weather Icons to SmartThings TWC API icons
+    * _Note:  Version 2 of STAmbientWeather **will not be migrated** to TWC API's. It is strongly recommended that one upgrade V2 to V3 of STAmbientWeather to avoid severe runtime errors._
+2. Changed current Weather Icons to SmartThings TWC API icons.
 3. Eliminated the need for a duplicate separate 'Refresh' tile.  A manual Refresh of your data can be activated by tapping on the tile labeled 'Refresh N mins' where N is an integer which reflects the interval of auto refreshing that was selected in the application preferences.
 4.  Added Moon Lunar Day & Phase to Weather Tiles
 5. Improved Weather Alerts to handle multiple alerts.
