@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/images/blue-ball.jpg" width="50"> SanderSoft 2019
+<img src="https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/images/blue-ball.jpg" width="50"> SanderSoft™ 2019
