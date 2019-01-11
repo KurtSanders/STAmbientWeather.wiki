@@ -1,1 +1,4 @@
-Welcome to the STAmbientWeather wiki!
+# Welcome to the STAmbientWeather!
+
+* [Description & Installation](https://github.com/KurtSanders/STAmbientWeather/)
+* [Change-log - Features by Version](https://github.com/KurtSanders/STAmbientWeather/wiki/Features-by-Version)
