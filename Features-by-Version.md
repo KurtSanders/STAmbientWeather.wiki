@@ -2,7 +2,7 @@
 ***
 **V3.03 - Jan 11, 2019**
 
-**Required Files in your SmartThings IDE Repository**  _(Use 'Update from Repo' to update the following files)_
+**Required Files in your SmartThings IDE Repository**  _(Use ':arrow_down:Update from Repo')_
 
 | IDE Repository    | Filename | Status |
 | :---: | :----------| :---:  |
