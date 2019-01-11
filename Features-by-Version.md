@@ -1,6 +1,4 @@
-<img src="https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/images/blue-ball.jpg" width="50">
-
-### Change-log: Features by Version
+## Change-log: Features by Version
 ***
 **V3.03 - Jan 11, 2019**
 
