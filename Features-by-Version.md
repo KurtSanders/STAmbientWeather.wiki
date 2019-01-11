@@ -4,6 +4,14 @@
 ***
 **V3.03 - Jan 10-12, 2019** _(Beta)_
 
+**Required Files in your SmartThings IDE Repository**
+
+| IDE Repository    | Filename |
+|-------------------|----------|
+| My SmartApps      | kurtsanders : Ambient Weather Station Service Manager V3 **(Updated)**  |
+| My Device Handler | kurtsanders : Ambient Weather Station V3 **(Updated)** <br>kurtsanders : Ambient Weather Station V3 No Color Tiles **(Updated)** <br>kurtsanders : Ambient Weather Station Remote Sensor V3 **(No Changes)**|
+
+
 1.  Converted all weather/location API calls to SmartThings supported TWC Weather/locational API's.  The depreciated API calls to Weather Underground will begin to fail. 
     * _Note:  Version 2 of STAmbientWeather **will not be migrated** to TWC API's. It is strongly recommended that one upgrade V2 to V3 of STAmbientWeather to avoid severe runtime errors._
 2. Changed current Weather Icons to SmartThings TWC API icons.
