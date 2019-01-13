@@ -1,5 +1,27 @@
 ## Change-log: Features by Version
 ***
+
+**V3.04 - Jan 13, 2019**
+
+**Required Files in your SmartThings IDE Repository**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station Service Manager V3 | **Updated**  |
+| My Device Handler | kurtsanders : Ambient Weather Station V3 | No Change  |
+| My Device Handler | kurtsanders : Ambient Weather Station V3 No Color Tiles | No Change  |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor V3 | No Change |
+
+1. Reset Refresh Schedule start time after a manual refresh from the device or the APP Touch.  This will reduce the warning from Ambient and/or SmartThings for "too many http requests".
+2. Added "up to 3 retries after waiting 10 seconds" when receiving "groovyx.net.http.HttpResponseException: Too Many Requests".  After 3 retires, the app will only attempt an HTTP request manually or per the cron Refresh interval.
+3. Added a **App Touch** capability to refresh all devices from the Automations view of the SmartThings App
+4. Provided a unique run number and timestamp in the Live logging messages.
+5. Corrected the order of showing the dynamic message on the secondary control logic:
+    * Feels-good <> Outside Temperature
+    * Rain > 0
+    * Wind > 0
+    * Humidity  
+
 **V3.03 - Jan 11, 2019**
 
 **Required Files in your SmartThings IDE Repository**  _(Use ':arrow_down:Update from Repo')_
