@@ -1,6 +1,36 @@
 ## Change-log: Features by Version
 ***
 
+**V3.05 - Jan 14, 2019**
+<p align="center">
+ActionTiles™
+</p>
+<p align="center">
+<img src="https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/images/ActionTilesWeatherTile.jpg" width="250">
+<br>Ambient Weather Station ActionTiles™ Integration</p>
+
+***
+
+**Required Files MUST be installed to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station Service Manager V3 | **Updated**  |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **New**  |
+| My Device Handler | kurtsanders : Ambient Weather Station V3 | No Change  |
+| My Device Handler | kurtsanders : Ambient Weather Station V3 No Color Tiles | No Change  |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor V3 | No Change |
+
+1. Added a **new** STAmbientWeather APP preference option to "Create a SmartWeather Station Tile for use as an Ambient Weather ActionTiles™ Weather Tile?".  
+  * When this new option is set to 'ON', and after SAVING from the APP, a local "special use" version of the **SmartWeather Station Tile** child device will be created with the title _"Ambient SmartWeather Station"_.  It will only receive the required weather data fields from the Ambient Weather Station at the same update frequency as the STAmbientWeather APP refresh setting.  
+  * If one has already installed the SmartThings namespace SmartWeather Tile Station installed and reporting their local weather, the child device created by STAmbientWeather will not impact that existing device.  
+  * If one does not have SmartThings namespace SmartWeather Station Tile, you may choose to install and configure it separately so that your ActionTiles™ dashboard has both Ambient and local weather. 
+     * [ActionTiles™ Tips & Tricks: How do I install a SmartWeather StationTile](https://www.smarttiles.click/help/tips-tricks/#Weather_Tile) 
+  * Do not modify the kurtsanders namespace SmartWeather Station Tile DTH or device as it is pre-configured to work only with STAmbientWeather.
+2. Added a unique Run number to each execution of STAmbientWeather in Live Logging.
+
+***
+
 **V3.04 - Jan 13, 2019**
 
 **Required Files in your SmartThings IDE Repository**  _(Use ':arrow_down:Update from Repo')_
@@ -21,6 +51,8 @@
     * Rain > 0
     * Wind > 0
     * Humidity  
+
+***
 
 **V3.03 - Jan 11, 2019**
 
@@ -43,6 +75,8 @@
 6. Added longitude & latitude in display for alerts
 7. Added logic to avoid severe errors caused by reduced features/functionality Ambient Weather displays, like the Ambient Model WS-8482.  This model weather station only reports inside temperature and outside temp/humidity values, but supports up to six (6) additional temperature and humidity only sensors (TX-3110B) for a total of seven reporting sensors.
 8. Several performance optimizations 
+
+***
  
 **V3.02 - Jan 7, 2019**
 
@@ -52,11 +86,15 @@
 1. Added Footcandle as a choice for another unit of measure for Solar Radiation
     - _1 Footcandle is equal to 10.7639104167097 Lux (SI unit). Footcandle measures the number of lumens per area of one square foot. 1 fc = 10.7639104167097 lx._
 
+***
+
 **V3.01 - Jan 6, 2019**
 
 1. Reduced complex nested menu trees during install to fix Android o/s install issues
 1. Added a 'NO COLOR' option preference **during install** to accomodate Android background color display issues.
 1. Added dynamic secondary control banner to the main temperature tile based on Feel Like, Rain, Wind or Humidity conditions.
+
+***
 
 **V3.0 - Jan 1, 2019**
 
