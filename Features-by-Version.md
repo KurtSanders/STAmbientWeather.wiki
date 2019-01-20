@@ -13,7 +13,7 @@
 | My Device Handler | kurtsanders : Ambient Weather Station V3 No Color Tiles | No Change  |
 | My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor V3 | No Change |
 
-1. Added Weather SM Alerts for:
+1. Added option in preferences to send Weather SMS Text Alerts for user defined values:
     * Low Temperature
     * High Temperature
     * Rain Detected
