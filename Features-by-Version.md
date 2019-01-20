@@ -1,7 +1,7 @@
 ## Change-log: Features by Version
 ***
 
-**V3.06 - Jan 20, 2019** Beta
+**V3.06 - Jan 20, 2019** βeta
 
 **Required Files MUST be installed to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
 
