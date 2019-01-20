@@ -1,6 +1,34 @@
 ## Change-log: Features by Version
 ***
 
+**V3.06 - Jan 20, 2019** Beta
+
+**Required Files MUST be installed to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station Service Manager V3 | **Updated**  |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **Updated** |
+| My Device Handler | kurtsanders : Ambient Weather Station V3 | No Change  |
+| My Device Handler | kurtsanders : Ambient Weather Station V3 No Color Tiles | No Change  |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor V3 | No Change |
+
+1. Added Weather SM Alerts for:
+    * Low Temperature
+    * High Temperature
+    * Rain Detected
+    * Severe Weather  
+
+2. The Weather SMS Alerts are sent per user preferences for once every {1,2,4,6,12,24} hours.
+3. Now sending imperial|metric explicit units of measure as defined from SmartThings Location **Temperature Scale** setting. Default UNIT is imperial, metric if user's 'Temperature Scale' is 'C' :
+    * Temperature (ºF|ºC)
+    * Wind (MPH|KPH)
+    * Humidity (%)
+    * Barometric Pressure (inHg|mmHg)
+    * Rain (in|cm)
+
+***
+
 **V3.05 - Jan 14, 2019**
 <p align="center">
 ActionTiles™
