@@ -1,7 +1,7 @@
 ## Change-log: Features by Version
 ***
 
-**V3.06 - Jan 20, 2019** βeta
+## **V3.06 - Jan 20, 2019** βeta
 
 **Required Files MUST be installed to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
 
@@ -9,27 +9,34 @@
 | :---: | :----------| :---:  |
 | My SmartApps      | kurtsanders : Ambient Weather Station Service Manager V3 | **Updated**  |
 | My Device Handler | kurtsanders : SmartWeather Tile Station | **Updated** |
-| My Device Handler | kurtsanders : Ambient Weather Station V3 | No Change  |
-| My Device Handler | kurtsanders : Ambient Weather Station V3 No Color Tiles | No Change  |
-| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor V3 | No Change |
+| My Device Handler | kurtsanders : Ambient Weather Station V3 | **Updated**  |
+| My Device Handler | kurtsanders : Ambient Weather Station V3 No Color Tiles | **Updated**  |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor V3 | **Updated** |
 
-1. Added option in preferences to send Weather SMS Text Alerts for user defined values:
+1. Added extensive re-coding to detect and accomodate users who have **more than one** Ambient Weather Station.
+    * Allows user to select ONE of their Ambient weather stations to install & configure.
+    * At this point, only **ONE instance of STAbientWeather** can be installed in SmartThings.  There are no plans to re-code to allow multiple weather stations, unless more users with multiple stations request. 
+    * If one wishes to select another weather station, they will need to delete the existing STAmbientWeather and start install again. 
+2. Added option in preferences to send Weather SMS Text Alerts for user defined values:
     * Low Temperature
     * High Temperature
     * Rain Detected
     * Severe Weather  
 
-2. The Weather SMS Alerts are sent per user preferences for once every {1,2,4,6,12,24} hours.
-3. Now sending imperial|metric explicit units of measure as defined from SmartThings Location **Temperature Scale** setting. Default UNIT is imperial, metric if user's 'Temperature Scale' is 'C' :
+3. The Weather SMS Alerts are sent per user preferences for once every {1,2,4,6,12,24} hours.
+4. Now sending imperial|metric explicit units of measure as defined from SmartThings Location **Temperature Scale** setting. Default UNIT is imperial, metric if user's 'Temperature Scale' is 'C' :
     * Temperature (ºF|ºC)
     * Wind (MPH|KPH)
     * Humidity (%)
     * Barometric Pressure (inHg|mmHg)
     * Rain (in|cm)
+5. Added Ambient Server DateTime to Tiles
+6. Added Battery Attribute Status for those select Ambient Weather Station models that return their 'Good/Bad' condition
+7. Added additional logic to handle the various Ambient Weather Station models with limited or missing weather  attributes from the full functionality outside network weather models.
 
 ***
 
-**V3.05 - Jan 14, 2019**
+## **V3.05 - Jan 14, 2019**
 <p align="center">
 ActionTiles™
 </p>
@@ -60,7 +67,7 @@ ActionTiles™
 
 ***
 
-**V3.04 - Jan 13, 2019**
+## **V3.04 - Jan 13, 2019**
 
 **Required Files in your SmartThings IDE Repository**  _(Use ':arrow_down:Update from Repo')_
 
@@ -83,7 +90,7 @@ ActionTiles™
 
 ***
 
-**V3.03 - Jan 11, 2019**
+## **V3.03 - Jan 11, 2019**
 
 **Required Files in your SmartThings IDE Repository**  _(Use ':arrow_down:Update from Repo')_
 
@@ -107,7 +114,7 @@ ActionTiles™
 
 ***
  
-**V3.02 - Jan 7, 2019**
+## **V3.02 - Jan 7, 2019**
 
 1. Added informative input titles for App setup and configuration
 1. Added a NEW separate SmartThings remote sensor device to report the internal temperature and humidity values originating from the Ambient's Weather Station console.  This new SmartThings device will appear as a remote sensor DTH tile. 
@@ -117,7 +124,7 @@ ActionTiles™
 
 ***
 
-**V3.01 - Jan 6, 2019**
+## **V3.01 - Jan 6, 2019**
 
 1. Reduced complex nested menu trees during install to fix Android o/s install issues
 1. Added a 'NO COLOR' option preference **during install** to accomodate Android background color display issues.
@@ -125,7 +132,7 @@ ActionTiles™
 
 ***
 
-**V3.0 - Jan 1, 2019**
+## **V3.0 - Jan 1, 2019**
 
 1. Eliminated the need for end users to obtain a developers APP key from Ambient.  End users ONLY need their weather stations' API key.
 1. Recognizes up to 8  Ambient (WH31B or similar) remote temperature/hydro sensor(s) as new child devices (separate SmartThing devices) for viewing and handling temperature and humidity events.  It is recommended to create a 'Room' called weather to group the weather station and remote sensors for ease of display.
