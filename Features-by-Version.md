@@ -1,22 +1,20 @@
 ## Change-log: Features by Version
 ***
 
-## **V3.1 - Jan 22, 2019** βeta
+## **V4 - Jan 25, 2019** βeta
 
 **Required Files MUST be installed to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
 
 | IDE Repository    | Filename | Status |
 | :---: | :----------| :---:  |
-| My SmartApps      | kurtsanders : Ambient Weather Station Service Manager V3 | **Updated**  |
+| My SmartApps      | kurtsanders : My Ambient Weather Station | **NEW**  |
 | My Device Handler | kurtsanders : SmartWeather Tile Station | **Updated** |
-| My Device Handler | kurtsanders : Ambient Weather Station V3 | **Updated**  |
-| My Device Handler | kurtsanders : Ambient Weather Station V3 No Color Tiles | **Updated**  |
-| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor V3 | **Updated** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **NEW**  |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **NEW** |
 
 1. Added extensive re-coding to detect and accomodate users who have **more than one** Ambient Weather Station.
     * Allows user to select ONE of their Ambient weather stations to install & configure.
-    * At this point, only **ONE instance of STAbientWeather** can be installed in SmartThings.  There are no plans to re-code to allow multiple weather stations, unless more users with multiple stations request. 
-    * If one wishes to select another weather station, they will need to delete the existing STAmbientWeather and start install again. 
+    * Allows multiple instances of the App to be installed to support additional weather station nodes.  
 2. Added option in preferences to send Weather SMS Text Alerts for user defined values:
     * Low Temperature
     * High Temperature
