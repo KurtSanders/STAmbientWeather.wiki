@@ -1,9 +1,9 @@
 ## Change-log: Features by Version
 ***
 
-## **V4 - Jan 25, 2019** βeta
+## **V4 - Jan 27, 2019** βeta
 
-**Required Files MUST be installed to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+**The Required Files MUST be installed to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
 
 | IDE Repository    | Filename | Status |
 | :---: | :----------| :---:  |
@@ -11,6 +11,9 @@
 | My Device Handler | kurtsanders : SmartWeather Tile Station | **Updated** |
 | My Device Handler | kurtsanders : Ambient Weather Station | **NEW**  |
 | My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **NEW** |
+
+> - *It is highly recommended that all other previous versions/files of Ambient Weather Station be removed and only these V4 files from the above table are present in your SmartThings IDE.*
+> - V3 cannot be updated to V4 due to the extensive re-coding to accomodate multiple instances of Ambient Weather Station nodes and SMS alerts.  A fresh/clean install of V4 is only supported.
 
 1. Added extensive re-coding to detect and accomodate users who have **more than one** Ambient Weather Station.
     * Allows user to select ONE of their Ambient weather stations to install & configure.
@@ -32,6 +35,7 @@
 6. Added Battery Attribute Status for those select Ambient Weather Station models that return their 'Good/Bad' condition
 7. Added additional logic to handle the various Ambient Weather Station models with limited or missing weather  attributes from the full functionality outside network weather models.
 8. Lowercase dewPoint and FeelsLike variables to be consistent with other SmartThings applications.
+9. Removed all dynamic background colors for valueTiles due to display inconsistencies between Android and Apple devices.
 
 ***
 
