@@ -31,6 +31,7 @@
 5. Added Ambient Server DateTime to Tiles
 6. Added Battery Attribute Status for those select Ambient Weather Station models that return their 'Good/Bad' condition
 7. Added additional logic to handle the various Ambient Weather Station models with limited or missing weather  attributes from the full functionality outside network weather models.
+8. Lowercase dewPoint and FeelsLike variables to be consistent with other SmartThings applications.
 
 ***
 
