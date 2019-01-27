@@ -12,17 +12,20 @@
 | My Device Handler | kurtsanders : Ambient Weather Station | **NEW**  |
 | My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **NEW** |
 
-> - *It is highly recommended that all other previous versions/files of Ambient Weather Station be removed and only these V4 files from the above table are present in your SmartThings IDE.*
-> - V3 cannot be updated to V4 due to the extensive re-coding to accomodate multiple instances of Ambient Weather Station nodes and SMS alerts.  A fresh/clean install of V4 is only supported.
+> - *It is REQUIRED that all other previous versions/files of Ambient Weather Station be removed and only these V4 files from the above table are the ONLY 'My Ambient Weather Station'  files from namespace 'kurtsanders' be present in your SmartThings IDE (My SmartApps and My Device Handlers') for V4 to operate as expected.*
+> - Ambient Weather Station V3 **cannot be updated** to V4 due to the extensive re-coding to accomodate multiple instances of Ambient Weather Station nodes, new sensor types, and SMS alerts.  A fresh/clean install of V4 is only supported.
 
-1. Added extensive re-coding to detect and accomodate users who have **more than one** Ambient Weather Station.
+1. Added extensive re-coding to detect and accomodate users who have **more than one** Ambient Weather Station nodes.
     * Allows user to select ONE of their Ambient weather stations to install & configure.
-    * Allows multiple instances of the App to be installed to support additional weather station nodes.  
-2. Added option in preferences to send Weather SMS Text Alerts for user defined values:
+    * Allows multiple instances of the App to be installed from the Marketplace to add  additional weather station nodes.
+    * Allows the user to name each 'My Ambient Weather Station' instance with a unique name, where the default provided (and recommended) is the Ambient Weather Station name as defined from Ambient.net.   
+2. Added option in preferences to send Weather SMS Text Alerts for user defined values :
     * Low Temperature
     * High Temperature
-    * Rain Detected
+    * Rain Detected¹
     * Severe Weather  
+
+    	* ¹Alerts are hidden if the installed weather station does not provide a value.
 
 3. The Weather SMS Alerts are sent per user preferences for once every {1,2,4,6,12,24} hours.
 4. Now sending imperial|metric explicit units of measure as defined from SmartThings Location **Temperature Scale** setting. Default UNIT is imperial, metric if user's 'Temperature Scale' is 'C' :
@@ -36,6 +39,9 @@
 7. Added additional logic to handle the various Ambient Weather Station models with limited or missing weather  attributes from the full functionality outside network weather models.
 8. Lowercase dewPoint and FeelsLike variables to be consistent with other SmartThings applications.
 9. Removed all dynamic background colors for valueTiles due to display inconsistencies between Android and Apple devices.
+10. Added detection of soil temp/humidity sensors as remote sensors.
+11. Added detection of pool temp sensor as a remote sensor w/o humidity values.
+12. Sends missing inside or outside temp/humidity values for the device with the suffix '- Console' from remote sensor's temp/humidity values if they exist.
 
 ***
 
