@@ -1,7 +1,7 @@
 ## Change-log: Features by Version
-***
+## **V4 βeta**
 
-## **V4 - Jan 27, 2019** βeta
+*ETA Release Date: Jan 27, 201*
 
 **The Required Files MUST be installed to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
 
@@ -12,8 +12,13 @@
 | My Device Handler | kurtsanders : Ambient Weather Station | **NEW**  |
 | My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **NEW** |
 
-> - *It is REQUIRED that all other previous versions/files of Ambient Weather Station be removed and only these V4 files from the above table are the ONLY 'My Ambient Weather Station'  files from namespace 'kurtsanders' be present in your SmartThings IDE (My SmartApps and My Device Handlers') for V4 to operate as expected.*
-> - Ambient Weather Station V3 **cannot be updated** to V4 due to the extensive re-coding to accomodate multiple instances of Ambient Weather Station nodes, new sensor types, and SMS alerts.  A fresh/clean install of V4 is only supported.
+#### Requirements:
+
+- Although a V3 installation will continue to function along side a new V4 install, it is highly recommended that the previous versions/files of the 'Ambient Weather Station' app in your ST IDE My SmartApps and My Device Handlers **be removed**.  V3 support will be minimal as V4 is now the supported distribution and will include new features/bug fixes moving forward.
+- The V4 files, from the table above, are the ONLY 'My Ambient Weather Station' files from namespace 'kurtsanders' to be present in your SmartThings IDE (My SmartApps and My Device Handlers') for V4.*
+- Ambient Weather Station V3 **cannot be updated** to V4 due to the extensive re-coding to accomodate multiple instances of Ambient Weather Station nodes, new sensor types, and SMS alerts.  A fresh/clean install of V4 is the only way to migrate to V4.
+
+#### Updates/Features
 
 1. Added extensive re-coding to detect and accomodate users who have **more than one** Ambient Weather Station nodes.
     * Allows user to select ONE of their Ambient weather stations to install & configure.
@@ -41,11 +46,13 @@
 9. Removed all dynamic background colors for valueTiles due to display inconsistencies between Android and Apple devices.
 10. Added detection of soil temp/humidity sensors as remote sensors.
 11. Added detection of pool temp sensor as a remote sensor w/o humidity values.
-12. Sends missing inside or outside temp/humidity values for the device with the suffix '- Console' from remote sensor's temp/humidity values if they exist.
+12. Sends missing inside or outside temp/humidity values for the ST device with the suffix 'Console' from the remote sensor #1's temp/humidity values, should they exist.
 
-***
+---
 
-## **V3.05 - Jan 14, 2019**
+## Version: 3.05 
+Release Date: Jan 14, 2019
+
 <p align="center">
 ActionTiles™
 </p>
@@ -76,7 +83,8 @@ ActionTiles™
 
 ***
 
-## **V3.04 - Jan 13, 2019**
+## Version: 3.04 
+Release Date: Jan 13, 2019
 
 **Required Files in your SmartThings IDE Repository**  _(Use ':arrow_down:Update from Repo')_
 
@@ -99,7 +107,8 @@ ActionTiles™
 
 ***
 
-## **V3.03 - Jan 11, 2019**
+## Version: 3.03 
+Release Date: Jan 11, 2019
 
 **Required Files in your SmartThings IDE Repository**  _(Use ':arrow_down:Update from Repo')_
 
@@ -123,7 +132,8 @@ ActionTiles™
 
 ***
  
-## **V3.02 - Jan 7, 2019**
+## Version: 3.02 
+Release Date: Jan 7, 2019
 
 1. Added informative input titles for App setup and configuration
 1. Added a NEW separate SmartThings remote sensor device to report the internal temperature and humidity values originating from the Ambient's Weather Station console.  This new SmartThings device will appear as a remote sensor DTH tile. 
@@ -133,7 +143,8 @@ ActionTiles™
 
 ***
 
-## **V3.01 - Jan 6, 2019**
+## Version: 3.01 
+Release Date: Jan 6, 2019
 
 1. Reduced complex nested menu trees during install to fix Android o/s install issues
 1. Added a 'NO COLOR' option preference **during install** to accomodate Android background color display issues.
@@ -141,7 +152,8 @@ ActionTiles™
 
 ***
 
-## **V3.0 - Jan 1, 2019**
+## Version: 3.00 
+Release Date: Jan 1, 2019
 
 1. Eliminated the need for end users to obtain a developers APP key from Ambient.  End users ONLY need their weather stations' API key.
 1. Recognizes up to 8  Ambient (WH31B or similar) remote temperature/hydro sensor(s) as new child devices (separate SmartThing devices) for viewing and handling temperature and humidity events.  It is recommended to create a 'Room' called weather to group the weather station and remote sensors for ease of display.
