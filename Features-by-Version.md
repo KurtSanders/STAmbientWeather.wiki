@@ -1,9 +1,22 @@
 ## Change-log: Features by Version
-## **V4 βeta**
 
-*ETA Release Date: Jan 27, 201*
+# My Ambient Weather Station
 
-**The Required Files MUST be installed to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+## **V4 βeta** 
+*ETA Release Date: Jan 28, 2019*
+
+### New SmartApp and DTH Names
+* The old SmartApp name of 'Ambient Weather Station Service Manager V3' has been changed to simply 'My Ambient Weather Station' for compatibility with ST naming standards which do not provide support for Version Numbers like 'V3' in the title.
+* Old 'Ambient Weather Station Service Manager V3' Device Handlers (DTH) with version number suffixes in the DTH file names have been removed. 
+ 
+  ### ST GitHub Settings for βeta
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| **beta**|
+
+**Required Files MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
 
 | IDE Repository    | Filename | Status |
 | :---: | :----------| :---:  |
@@ -12,11 +25,15 @@
 | My Device Handler | kurtsanders : Ambient Weather Station | **NEW**  |
 | My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **NEW** |
 
+
 #### Requirements:
 
-- Although a V3 installation will continue to function along side a new V4 install, it is highly recommended that the previous versions/files of the 'Ambient Weather Station' app in your ST IDE My SmartApps and My Device Handlers **be removed**.  V3 support will be minimal as V4 is now the supported distribution and will include new features/bug fixes moving forward.
-- The V4 files, from the table above, are the ONLY 'My Ambient Weather Station' files from namespace 'kurtsanders' to be present in your SmartThings IDE (My SmartApps and My Device Handlers') for V4.*
-- Ambient Weather Station V3 **cannot be updated** to V4 due to the extensive re-coding to accomodate multiple instances of Ambient Weather Station nodes, new sensor types, and SMS alerts.  A fresh/clean install of V4 is the only way to migrate to V4.
+- Although a 'Ambient Weather Station Service Manager V3' installation can continue to operate  along side a new 'My Ambient Weather Station' install, it is highly recommended that the previous versions/files in your ST IDE My SmartApps and My Device Handlers **be removed**.  Support, going forward, will be minimal in previous releases as 'My Ambient Weather Station' is now the officially supported distribution and will include new features/bug fixes moving forward.
+- The 'My Ambient Weather Station' files, from the table above, are the ONLY files you will need to install.  They are identified from namespace 'kurtsanders' in your SmartThings IDE (My SmartApps and My Device Handlers').
+- Ambient Weather Station Service Manager V3 **cannot be migrated/updated** to 'My Ambient Weather Station' due to the new architecture and extensive re-coding to accomodate multiple instances of Ambient Weather Station nodes, new sensor types, SMS alerts, etc.  A fresh/clean install of 'My Ambient Weather Station' is the only way to migrate to this release.
+
+#### [Install Instructions](https://github.com/KurtSanders/STAmbientWeather/tree/beta)
+
 
 #### Updates/Features
 
@@ -39,14 +56,16 @@
     * Humidity (%)
     * Barometric Pressure (inHg|mmHg)
     * Rain (in|cm)
-5. Added Ambient Server DateTime to Tiles
-6. Added Battery Attribute Status for those select Ambient Weather Station models that return their 'Good/Bad' condition
-7. Added additional logic to handle the various Ambient Weather Station models with limited or missing weather  attributes from the full functionality outside network weather models.
-8. Lowercase dewPoint and FeelsLike variables to be consistent with other SmartThings applications.
-9. Removed all dynamic background colors for valueTiles due to display inconsistencies between Android and Apple devices.
+5. Added Ambient Server DateTime to weather device tiles, which will show the date/time of the Ambient.net server that was responding.
+6. Added a Battery attribute status icon for those select Ambient Weather Station models that return their 'Good/Bad' battery condition.  Otherwise a battery icon showing N/A is displayed.
+7. Added additional logic to handle the various Ambient Weather Station models with limited or missing weather attributes from the full functionality outside network weather models.
+8. Lowercase dewPoint and FeelsLike internal variables to be consistent with other SmartThings weather applications.
+9. Removed all dynamic background colors for standard & value tiles due to color display inconsistencies between Android and Apple devices.
 10. Added detection of soil temp/humidity sensors as remote sensors.
 11. Added detection of pool temp sensor as a remote sensor w/o humidity values.
 12. Sends missing inside or outside temp/humidity values for the ST device with the suffix 'Console' from the remote sensor #1's temp/humidity values, should they exist.
+13. Provides an '(N Alerts)' prefix to the main weather device secondary display message when severe weather is detected.
+14. Truncates extended severe weather details to a total of 300 characters to be readable in mobile devices. 
 
 ---
 
