@@ -1,12 +1,12 @@
 ## Change-log: Features by Version
 
-# My Ambient Weather Station
+# Ambient Weather Station
 
 ## **V4 βeta** 
 *ETA Release Date: Jan 28, 2019*
 
 ### New SmartApp and DTH Names
-* The old SmartApp name of 'Ambient Weather Station Service Manager V3' has been changed to simply 'My Ambient Weather Station' for compatibility with ST naming standards which do not provide support for Version Numbers like 'V3' in the title.
+* The old SmartApp name of 'Ambient Weather Station Service Manager V3' has been changed to simply 'Ambient Weather Station' for compatibility with ST naming standards which do not provide support for Version Numbers like 'V3' in the title.
 * Old 'Ambient Weather Station Service Manager V3' Device Handlers (DTH) with version number suffixes in the DTH file names have been removed. 
  
   ### ST GitHub Settings for βeta
@@ -20,7 +20,7 @@
 
 | IDE Repository    | Filename | Status |
 | :---: | :----------| :---:  |
-| My SmartApps      | kurtsanders : My Ambient Weather Station | **NEW**  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **NEW**  |
 | My Device Handler | kurtsanders : SmartWeather Tile Station | **Updated** |
 | My Device Handler | kurtsanders : Ambient Weather Station | **NEW**  |
 | My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **NEW** |
@@ -28,9 +28,9 @@
 
 #### Requirements:
 
-- Although a 'Ambient Weather Station Service Manager V3' installation can continue to operate  along side a new 'My Ambient Weather Station' install, it is highly recommended that the previous versions/files in your ST IDE My SmartApps and My Device Handlers **be removed**.  Support, going forward, will be minimal in previous releases as 'My Ambient Weather Station' is now the officially supported distribution and will include new features/bug fixes moving forward.
-- The 'My Ambient Weather Station' files, from the table above, are the ONLY files you will need to install.  They are identified from namespace 'kurtsanders' in your SmartThings IDE (My SmartApps and My Device Handlers').
-- Ambient Weather Station Service Manager V3 **cannot be migrated/updated** to 'My Ambient Weather Station' due to the new architecture and extensive re-coding to accomodate multiple instances of Ambient Weather Station nodes, new sensor types, SMS alerts, etc.  A fresh/clean install of 'My Ambient Weather Station' is the only way to migrate to this release.
+- Although a 'Ambient Weather Station Service Manager V3' installation can continue to operate  along side a new 'Ambient Weather Station' install, it is highly recommended that the previous versions/files in your ST IDE My SmartApps and My Device Handlers **be removed**.  Support, going forward, will be minimal in previous releases as 'Ambient Weather Station' is now the officially supported distribution and will include new features/bug fixes moving forward.
+- The 'Ambient Weather Station' files, from the table above, are the ONLY files you will need to install.  They are identified from namespace 'kurtsanders' in your SmartThings IDE (My SmartApps and My Device Handlers').
+- Ambient Weather Station Service Manager V3 **cannot be migrated/updated** to 'Ambient Weather Station' due to the new architecture and extensive re-coding to accomodate multiple instances of Ambient Weather Station nodes, new sensor types, SMS alerts, etc.  A fresh/clean install of 'Ambient Weather Station' is the only way to migrate to this release.
 
 #### [Install Instructions](https://github.com/KurtSanders/STAmbientWeather/tree/beta)
 
@@ -40,7 +40,7 @@
 1. Added extensive re-coding to detect and accomodate users who have **more than one** Ambient Weather Station nodes.
     * Allows user to select ONE of their Ambient weather stations to install & configure.
     * Allows multiple instances of the App to be installed from the Marketplace to add  additional weather station nodes.
-    * Allows the user to name each 'My Ambient Weather Station' instance with a unique name, where the default provided (and recommended) is the Ambient Weather Station name as defined from Ambient.net.   
+    * Allows the user to name each 'Ambient Weather Station' instance with a unique name, where the default provided (and recommended) is the Ambient Weather Station name as defined from Ambient.net.   
 2. Added option in preferences to send Weather SMS Text Alerts for user defined values :
     * Low Temperature
     * High Temperature
