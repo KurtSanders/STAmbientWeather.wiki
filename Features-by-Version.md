@@ -3,7 +3,7 @@
 # Ambient Weather Station
 
 ## **V4 βeta** 
-*ETA Release Date: Jan 28, 2019*
+*ETA Release Date: Feb 1, 2019*
 
 ### New SmartApp and DTH Names
 * The old SmartApp name of 'Ambient Weather Station Service Manager V3' has been changed to simply 'Ambient Weather Station' for compatibility with ST naming standards which do not provide support for Version Numbers like 'V3' in the title.
@@ -66,6 +66,11 @@
 12. Sends missing inside or outside temp/humidity values for the ST device with the suffix 'Console' from the remote sensor #1's temp/humidity values, should they exist.
 13. Provides an '(N Alerts)' prefix to the main weather device secondary display message when severe weather is detected.
 14. Truncates extended severe weather details to a total of 300 characters to be readable in mobile devices. 
+15. Determines latitude and longitude coordinates from zipCode preference for displaying TWC severe weather alerts. 
+16. Added new preference option to shorten or eliminate the base prefix name used for creating the ST weather devices
+17. Added 'Refresh All' action function to both 'Tile Last Refreshed...' and 'Refresh Cycle...' tiles. When pressed, this will cause all sensor devices to be refreshed and the refresh cycle timer to be reset to avoid excessive HTTP requests error.
+18. Changed logic to accomodate up to 99 remote sensors from API.
+19. Changed w/m² to lux conversion to w/m² * 126.7 = lux to match Ambient 2902 console conversion.  FootCandles (FC) conversion is w/m² * 126.7 * 0.0929.  Formatted light values with a comma for device display.
 
 ---
 
