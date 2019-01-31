@@ -9,3 +9,5 @@ This SmartThings application (V3) provides access to your [Ambientweather.net](h
 #### * [Description & Installation](https://github.com/KurtSanders/STAmbientWeather/)
 #### * [Change-log - Features by Version](https://github.com/KurtSanders/STAmbientWeather/wiki/Features-by-Version)
 #### * [Ambient Weather Stations API Data Chart](https://github.com/KurtSanders/STAmbientWeather/wiki/Ambient-Weather-Station-Model-Data-Chart)
+
+#### * [Ambient Weather Stations Light Conversion to Lux](https://github.com/KurtSanders/STAmbientWeather/wiki/Why-Is-The-Ambient-Lux-To-W-M%C2%B2-Conversion-Factor-126.7%3F)
