@@ -3,13 +3,12 @@
 # Ambient Weather Station
 
 ## **V4.0.0 ** 
-*ETA Release Date: Feb 1, 2019*
 
 ### New SmartApp and DTH Names
 * The old SmartApp name of 'Ambient Weather Station Service Manager V3' has been changed to simply 'Ambient Weather Station' for compatibility with ST naming standards which do not provide support for Version Numbers like 'V3' in the title.
 * Old 'Ambient Weather Station Service Manager V3' Device Handlers (DTH) with version number suffixes in the DTH file names have been removed. 
  
-  ### ST GitHub Settings for βeta
+  ### ST GitHub Settings for 4.0.0
 | Name | Value |
 |------|-------|
 |Owner | kurtsanders |
