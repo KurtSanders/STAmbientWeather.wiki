@@ -14,7 +14,7 @@
 |------|-------|
 |Owner | kurtsanders |
 |Name: | STAmbientWeather|
-|Branch| **beta**|
+|Branch| **master**|
 
 **Required Files MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
 
@@ -32,7 +32,7 @@
 - The 'Ambient Weather Station' files, from the table above, are the ONLY files you will need to install.  They are identified from namespace 'kurtsanders' in your SmartThings IDE (My SmartApps and My Device Handlers').
 - Ambient Weather Station Service Manager V3 **cannot be migrated/updated** to 'Ambient Weather Station' due to the new architecture and extensive re-coding to accomodate multiple instances of Ambient Weather Station nodes, new sensor types, SMS alerts, etc.  A fresh/clean install of 'Ambient Weather Station' is the only way to migrate to this release.
 
-#### [Install Instructions](https://github.com/KurtSanders/STAmbientWeather/tree/beta)
+#### [Install Instructions](https://github.com/KurtSanders/STAmbientWeather/tree/master)
 
 
 #### Updates/Features
