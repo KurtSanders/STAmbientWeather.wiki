@@ -2,7 +2,7 @@
 
 # Ambient Weather Station
 
-## **V4 βeta** 
+## **V4.0.0 ** 
 *ETA Release Date: Feb 1, 2019*
 
 ### New SmartApp and DTH Names
