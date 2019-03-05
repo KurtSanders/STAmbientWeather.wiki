@@ -2,6 +2,51 @@
 
 # Ambient Weather Station
 
+## **V4.0.1 ** 
+
+#### Patch to correct reported issue of numeric values (X) are rounded to 0.1 if X > 0 and X < 0.1 because SmartThings Tiles cannot display values in this range.
+
+* Created new attributes for the main weather console device that are "as is" reported by Ambient Weather Data API without rounding.  These new non displayable attributes have a suffix added **'_real'** and are only programmatically available via other SmartApps, like WebCore, etc.
+
+        // Actual numeric values from Ambient Weather API non rounded"
+        attribute "windspeedmph_real", "number"
+        attribute "windgustmph_real", "number"
+        attribute "maxdailygust_real", "number"
+        attribute "tempf_real", "number"
+        attribute "hourlyrainin_real", "number"
+        attribute "eventrainin_real", "number"
+        attribute "dailyrainin_real", "number"
+        attribute "weeklyrainin_real", "number"
+        attribute "monthlyrainin_real", "number"
+        attribute "totalrainin_real", "number"
+        attribute "baromrelin_real", "number"
+        attribute "baromabsin_real", "number"
+        attribute "humidity_real", "number"
+        attribute "tempinf_real", "number"
+        attribute "humidityin_real", "number"
+        attribute "solarradiation_real", "number"
+        attribute "feelsLike_real", "number"
+        attribute "dewPoint_real", "number"
+     
+ 
+  ### ST GitHub Settings for 4.0.1
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| **master**|
+
+**Required Files MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated**  |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **Updated**  |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
+
+---
+
 ## **V4.0.0 ** 
 
 ### New SmartApp and DTH Names
