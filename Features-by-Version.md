@@ -2,6 +2,28 @@
 
 # Ambient Weather Station
 
+## **V4.0.2 ** 
+
+#### Added the ability to suppress Weather Alerts using the [Nation Weather Services Product Identifiers](https://forecast.weather.gov/product_types.php) in the preferences menu. 
+ 
+  ### ST GitHub Settings for 4.0.2
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| **master**|
+
+**Required Files MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated**  |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **UnChanged**  |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
+
+---
+
 ## **V4.0.1 ** 
 
 #### Patch to correct reported issue of numeric values (X) are rounded to 0.1 if X > 0 and X < 0.1 because SmartThings Tiles cannot display values in this range.
