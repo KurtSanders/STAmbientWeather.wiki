@@ -2,6 +2,31 @@
 
 # Ambient Weather Station
 
+## **V4.0.4 ** 
+
+#### Fixed Bugs:
+1. Added logic to search for and handle adding random remote sensors from 1 to 8
+2. Added logic to accomodate missing temp values from TWC for alerting
+ 
+  ### ST GitHub Settings for 4.0.4
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| **master**|
+
+**Required Files MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated**  |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **UnChanged**  |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
+
+---
+
+
 ## **V4.0.3 ** 
 
 #### Fixed Bug in "Notify Rain Detected to SMS alert" when hourly rain values which are less than 1 and greater than zero. 
