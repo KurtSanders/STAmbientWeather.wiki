@@ -2,7 +2,7 @@
 
 # Ambient Weather Station
 
-## **V4.1 ** 
+## **V4.10 ** 
 
 #### Fixed Bugs:
 1. Added "Units of Measure Selection" in the SmartApp Preferences 
