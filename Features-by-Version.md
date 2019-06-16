@@ -20,8 +20,8 @@
 | IDE Repository    | Filename | Status |
 | :---: | :----------| :---:  |
 | My SmartApps      | kurtsanders : Ambient Weather Station | **Updated**  |
-| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
 | My Device Handler | kurtsanders : Ambient Weather Station | **Updated**  |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
 | My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
 
 Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files and select Units of Measure for Rain, Wind, Barometric Pressure and Temperature!
