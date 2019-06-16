@@ -8,7 +8,7 @@
 1. Added "Units of Measure Selection" in the SmartApp Preferences 
 2. Supported various "mix & match" units of measure for Wind, Temperature, Barometric Pressure and Rain
  
-  ### ST GitHub Settings for 4.0.4
+  ### ST GitHub Settings for 4.10
 | Name | Value |
 |------|-------|
 |Owner | kurtsanders |
@@ -21,8 +21,8 @@
 | :---: | :----------| :---:  |
 | My SmartApps      | kurtsanders : Ambient Weather Station | **Updated**  |
 | My Device Handler | kurtsanders : Ambient Weather Station | **Updated**  |
-| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
-| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | UnChanged |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | UnChanged |
 
 Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files and select Units of Measure for Rain, Wind, Barometric Pressure and Temperature!
 
