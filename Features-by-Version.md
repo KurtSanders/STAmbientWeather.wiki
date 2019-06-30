@@ -7,6 +7,7 @@
 #### Fixed Bugs:
 1. Added "Units of Measure Selection" in the SmartApp Preferences 
 2. Supported various "mix & match" units of measure for Wind, Temperature, Barometric Pressure and Rain
+3. Corrected missing Soil Sensors
  
   ### ST GitHub Settings for 4.10
 | Name | Value |
