@@ -21,8 +21,8 @@
 
 | IDE Repository    | Filename | Status |
 | :---: | :----------| :---:  |
-| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated**  |
-| My Device Handler | kurtsanders : Ambient Weather Station | UnChanged |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **Updated** |
 | My Device Handler | kurtsanders : SmartWeather Tile Station | UnChanged |
 | My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | UnChanged |
 
