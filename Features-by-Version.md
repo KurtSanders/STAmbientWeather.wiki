@@ -8,20 +8,21 @@
 1. Added "Units of Measure Selection" in the SmartApp Preferences 
 2. Supported various "mix & match" units of measure for Wind, Temperature, Barometric Pressure and Rain
 3. Corrected missing Soil Sensors
+4. Added additional logic for adding extra remote weather sensors during installation
  
   ### ST GitHub Settings for 4.10
 | Name | Value |
 |------|-------|
 |Owner | kurtsanders |
 |Name: | STAmbientWeather|
-|Branch| **bugfix**|
+|Branch| **master**|
 
 **Required Files MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
 
 | IDE Repository    | Filename | Status |
 | :---: | :----------| :---:  |
 | My SmartApps      | kurtsanders : Ambient Weather Station | **Updated**  |
-| My Device Handler | kurtsanders : Ambient Weather Station | **Updated**  |
+| My Device Handler | kurtsanders : Ambient Weather Station | UnChanged |
 | My Device Handler | kurtsanders : SmartWeather Tile Station | UnChanged |
 | My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | UnChanged |
 
