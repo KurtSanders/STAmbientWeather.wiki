@@ -6,6 +6,11 @@
 
 #### Feature Request:
 1. Added support for the [Ambient Weather PM25 PM2.5 Wireless Indoor / Outdoor Particulate Monitor](https://www.ambientweather.com/ampm25.html) as a separate remote sensor.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/images/PM25-2.jpg" width=200>
+</p>
+
   * Requires the new 'Ambient Particulate Monitor' device type handler (DTH)
   * The sensor is a high quality Honeywell HPM Series Particle Sensor.
   * PM2.5 refers to particles that are 2.5 microns or smaller in diameter. The high quality Honeywell HPM Series Particle Sensor uses laser scattering to radiate suspending particles in the air, then collects scattering light to obtain the curve of scattering light change with time. The microprocessor calculates equivalent particle diameter and the number of particles with different diameter per unit volume.
