@@ -2,6 +2,44 @@
 
 # Ambient Weather Station
 
+## **V4.2 ** 
+
+#### Feature Request:
+1. Added support for the [Ambient Weather PM25 PM2.5 Wireless Indoor / Outdoor Particulate Monitor](https://www.ambientweather.com/ampm25.html) as a separate remote sensor.
+* Requires the new 'Ambient Particulate Monitor' device type handler (DTH)
+* The sensor is a high quality Honeywell HPM Series Particle Sensor.
+* PM2.5 refers to particles that are 2.5 microns or smaller in diameter. The high quality Honeywell HPM Series Particle Sensor uses laser scattering to radiate suspending particles in the air, then collects scattering light to obtain the curve of scattering light change with time. The microprocessor calculates equivalent particle diameter and the number of particles with different diameter per unit volume.
+* The following describes the Air Quality Index (AQI) vs. PM2.5 breakpoints.
+  * AQI Category: Breakpoints
+    * Good: 0.0 – 12.0 (µg/m3
+Moderate: 12.1 – 35.4 (µg/m3)
+Unhealthy for Sensitive Groups: 35.5 – 55.4 (µg/m3)
+Unhealthy: 55.5 – 150.4 (µg/m3)
+Very Unhealthy: 150.5 – 250.4 (µg/m3)
+Hazardous: 250.5 – 350.4 (µg/m3)
+Extremely Hazardous: 350.5 – 500 (µg/m3)
+
+  ### ST GitHub Settings for 4.2
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| **master**|
+
+**Required Files MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated** |
+| My Device Handler | kurtsanders : Ambient Particulate Monitor | **New** |
+| My Device Handler | kurtsanders : Ambient Weather Station | UnChanged |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | UnChanged |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | UnChanged |
+
+Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files.
+
+---
+
 ## **V4.11 ** 
 
 #### Feature Request:
