@@ -25,7 +25,7 @@
 | My SmartApps      | kurtsanders : Ambient Weather Station | **Updated** |
 | My Device Handler | kurtsanders : Ambient Particulate Monitor | **Updated** |
 | My Device Handler | kurtsanders : Ambient Weather Station | **Updated** |
-| My Device Handler | kurtsanders : SmartWeather Tile Station | **Updated**d |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **Updated** |
 | My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **Updated** |
 
 Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files.
