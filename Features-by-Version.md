@@ -2,7 +2,38 @@
 
 # Ambient Weather Station
 
-## **V4.2 Testing ** 
+## **V4.21 Testing ** 
+
+#### Bug Fixes & Feature Request:
+1. Fixed new install 'Unexpected Error' bug for users who did not have the PM25 accessory.
+2. Added Refresh Button back to screen for a manual refresh.  
+3. Updated battery values sent by various Ambient models
+4. Changed the HTTP Get params to reduce number of 'groovyx.net.http.HttpResponseException: Too Many Requests' error messages from SmartThings
+5. Removed 'seconds' from 'Duration from Last Rain' string 
+
+  ### ST GitHub Settings for 4.21
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| **master**|
+
+**Required Files MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated** |
+| My Device Handler | kurtsanders : Ambient Particulate Monitor | **Updated** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **Updated** |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **Updated**d |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **Updated** |
+
+Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files.
+
+---
+
+
+## **V4.20** 
 
 #### Feature Request:
 1. Added support for the [Ambient Weather PM25 PM2.5 Wireless Indoor / Outdoor Particulate Monitor](https://www.ambientweather.com/ampm25.html) as a separate remote sensor.
