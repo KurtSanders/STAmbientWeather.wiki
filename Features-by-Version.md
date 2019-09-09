@@ -2,7 +2,35 @@
 
 # Ambient Weather Station
 
-## **V4.21 Testing ** 
+## **V4.22  TESTING ** 
+
+#### Bug Fixes & Feature Request:
+1. Added new SmartApp preference setting to ignore the device battery values sent by the Ambient API.  Reported device battery levels are very unpredictable and cause SmartThings to notify of low battery when weather device is fully charged. If selected, device battery level will be set to 100%. 
+2. Made selecting all of the 'Units of Measure' easier when installing.
+3. If invalid zipcode or coordinates are entered, the SmartThings hub geolocation will be used by TWC API.
+
+  ### ST GitHub Settings for 4.22
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| **master**|
+
+**Required Files since previous version MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated** |
+| My Device Handler | kurtsanders : Ambient Particulate Monitor | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **UnChanged** |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
+
+Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files.
+
+---
+
+## **V4.21 ** 
 
 #### Bug Fixes & Feature Request:
 1. Fixed new install 'Unexpected Error' bug for users who did not have the PM25 accessory.
