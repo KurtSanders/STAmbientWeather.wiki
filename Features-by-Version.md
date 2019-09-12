@@ -2,7 +2,34 @@
 
 # Ambient Weather Station
 
-## **V4.22  TESTING ** 
+## **V4.23** 
+
+#### Bug Fix:
+1. Corrected a condition where a user, who had activated Weather Alerts/Notifications, could not deactivate the Weather Alerts/Notifications by removing the mobile phone number as directed in the input field's instructions.  Removing the mobile phone from the input field is now possible and will defeat Weather Alerts/Notifications.
+2. Changed default Weather Alert/Notifications interval to every 4 hours.
+
+  ### ST GitHub Settings for 4.23
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| **master**|
+
+**Required Files since previous version MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated** |
+| My Device Handler | kurtsanders : Ambient Particulate Monitor | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **UnChanged** |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
+
+Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files.
+
+---
+
+## **V4.22** 
 
 #### Bug Fixes & Feature Request:
 1. Added new SmartApp preference setting to ignore the device battery values sent by the Ambient API.  Reported device battery levels are very unpredictable and cause SmartThings to notify of low battery when weather device is fully charged. If selected, device battery level will be set to 100%. 
