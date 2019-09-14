@@ -2,6 +2,32 @@
 
 # Ambient Weather Station
 
+## **V4.24** 
+
+#### Feature Request:
+1. :new: Added **Millimeter as a unit of measurement** for rainfall.
+
+  ### ST GitHub Settings for 4.24
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| **master**|
+
+**Required Files since previous version MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated** |
+| My Device Handler | kurtsanders : Ambient Particulate Monitor | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **UnChanged** |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
+
+Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files.
+
+---
+
 ## **V4.23** 
 
 #### Bug Fix:
