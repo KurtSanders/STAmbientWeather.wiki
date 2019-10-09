@@ -2,7 +2,33 @@
 
 # Ambient Weather Station
 
-## **V4.24** 
+## **V4.3.0** 
+
+#### Feature Request:
+1. :new: Added **[Pushover™ Service](https://pushover.net/)** as an additional means for event notifications, along with SMS and ST Push. Pushover™ makes it easy to get real-time notifications on your Android, iPhone, iPad, and Desktop (Android Wear and Apple Watch, too!)
+
+  ### ST GitHub Settings for 4.3.0
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| **master**|
+
+**Required Files since previous version MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated** |
+| My Device Handler | kurtsanders : Ambient Particulate Monitor | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **UnChanged** |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
+
+Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files.
+
+---
+
+## **V4.2.4** 
 
 #### Feature Request:
 1. :new: Added **Millimeter as a unit of measurement** for rainfall.
