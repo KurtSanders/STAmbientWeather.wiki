@@ -2,7 +2,34 @@
 
 # Ambient Weather Station
 
-## **V4.3.1** 
+## **V5.0.0** (Beta)
+
+#### Feature Request:
+1. Added color and bolding for keywords in Pushover™ Service for notifications.
+2. Continue to identify & correct unwanted weather alert notifications
+
+  ### ST GitHub Settings for 5.0.0
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| **bugfix**|
+
+**Required Files since previous version MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated** |
+| My Device Handler | kurtsanders : Ambient Particulate Monitor | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **UnChanged** |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
+
+Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files.
+
+---
+
+## **V4.3.1** (Beta)
 
 #### Feature Request:
 1. Working to identify and correct bugs in the new Pushover™ Service for notifications
@@ -28,7 +55,7 @@ Required: Please run Ambient Weather Station SmartThings SmartApp setup after in
 
 ---
 
-## **V4.3.0** 
+## **V4.3.0** (Production)
 
 #### Feature Request:
 1. :new: Added **[Pushover™ Service](https://pushover.net/)** as an additional means for event notifications, along with SMS and ST Push. Pushover™ makes it easy to get real-time notifications on your Android, iPhone, iPad, and Desktop (Android Wear and Apple Watch, too!)
