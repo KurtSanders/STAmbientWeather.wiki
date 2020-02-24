@@ -2,9 +2,9 @@
 
 # Ambient Weather Station
 
-## **V5.0.0** (Beta)
+## **V5.0.0** (Production)
 
-#### Feature Request:
+#### Feature Request and Bug Fixes:
 1. Added color and bolding for keywords in Pushover™ Service for notifications.
 2. Continue to identify & correct unwanted weather alert notifications
 
@@ -19,17 +19,17 @@
 
 | IDE Repository    | Filename | Status |
 | :---: | :----------| :---:  |
-| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated** |
-| My Device Handler | kurtsanders : Ambient Particulate Monitor | **UnChanged** |
-| My Device Handler | kurtsanders : Ambient Weather Station | **UnChanged** |
-| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
-| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated 5.0.0** |
+| My Device Handler | kurtsanders : Ambient Particulate Monitor | **UnChanged 4.21** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **UnChanged 4.21** |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged 4.21** |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged 4.21** |
 
-Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files.
+Required: Execute Ambient Weather Station SmartThings SmartApp setup on your mobile device safter installing these updated files.  Please verify all settings and save.
 
 ---
 
-## **V4.3.1** (Beta)
+## **V4.3.1**
 
 #### Feature Request:
 1. Working to identify and correct bugs in the new Pushover™ Service for notifications
@@ -55,7 +55,7 @@ Required: Please run Ambient Weather Station SmartThings SmartApp setup after in
 
 ---
 
-## **V4.3.0** (Production)
+## **V4.3.0** 
 
 #### Feature Request:
 1. :new: Added **[Pushover™ Service](https://pushover.net/)** as an additional means for event notifications, along with SMS and ST Push. Pushover™ makes it easy to get real-time notifications on your Android, iPhone, iPad, and Desktop (Android Wear and Apple Watch, too!)
