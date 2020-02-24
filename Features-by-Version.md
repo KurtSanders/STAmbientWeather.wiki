@@ -13,7 +13,7 @@
 |------|-------|
 |Owner | kurtsanders |
 |Name: | STAmbientWeather|
-|Branch| **bugfix**|
+|Branch| **master**|
 
 **Required Files since previous version MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
 
