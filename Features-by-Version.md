@@ -26,7 +26,7 @@
 
 ---
 
-## **V5.0.0** (Production)
+## **V5.0.0**
 
 #### Feature Request and Bug Fixes:
 1. Added color and bolding for keywords in Pushover™ Service for notifications.
