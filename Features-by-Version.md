@@ -2,6 +2,30 @@
 
 # Ambient Weather Station
 
+## **V5.0.2** (Production)
+
+#### Feature Request and Bug Fixes:
+1. Corrected bug in lastRainDate time duration calculation
+
+  ### ST GitHub Settings for 5.0.2
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| **master**|
+
+**Required Files since previous version MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated 5.0.2** |
+| My Device Handler | kurtsanders : Ambient Particulate Monitor | **UnChanged 4.21** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **UnChanged 4.21** |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged 4.21** |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged 4.21** |
+
+---
+
 ## **V5.0.0** (Production)
 
 #### Feature Request and Bug Fixes:
