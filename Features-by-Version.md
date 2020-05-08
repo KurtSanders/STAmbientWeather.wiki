@@ -2,7 +2,33 @@
 
 # Ambient Weather Station
 
-## **V5.0.2** (Production)
+## **V5.03** (Production)
+
+#### Features & Bug Fix:
+1. Units of measure corrected for display in the new ST Mobile Client app
+
+  ### ST GitHub Settings for 5.03
+| Name | Value |
+|------|-------|
+|Owner | kurtsanders |
+|Name: | STAmbientWeather|
+|Branch| master|
+
+**Required Files since previous version MUST be installed and published to your SmartThings IDE Repositories**  _(Use ':arrow_down:Update from Repo')_
+
+| IDE Repository    | Filename | Status |
+| :---: | :----------| :---:  |
+| My SmartApps      | kurtsanders : Ambient Weather Station | **Updated** |
+| My Device Handler | kurtsanders : Ambient Particulate Monitor | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **UnChanged** |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
+
+Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files.
+
+---
+
+## **V5.0.2** 
 
 #### Feature Request and Bug Fixes:
 1. Corrected bug in lastRainDate time duration calculation
