@@ -5,7 +5,8 @@
 ## **V5.03** (Production)
 
 #### Features & Bug Fix:
-1. Units of measure corrected for display in the new ST Mobile Client app
+1. Units of measure corrected for display in the new ST Mobile Client app.
+2. Added definition metadata fields (vid and mmm) to Ambient Weather Console and Remote device tiles to correctly display **temperature** on the dashboard of the new ST Mobile Client.
 
   ### ST GitHub Settings for 5.03
 | Name | Value |
@@ -20,9 +21,9 @@
 | :---: | :----------| :---:  |
 | My SmartApps      | kurtsanders : Ambient Weather Station | **Updated** |
 | My Device Handler | kurtsanders : Ambient Particulate Monitor | **UnChanged** |
-| My Device Handler | kurtsanders : Ambient Weather Station | **UnChanged** |
-| My Device Handler | kurtsanders : SmartWeather Tile Station | **UnChanged** |
-| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **UnChanged** |
+| My Device Handler | kurtsanders : Ambient Weather Station | **Updated** |
+| My Device Handler | kurtsanders : SmartWeather Tile Station | **Updated** |
+| My Device Handler | kurtsanders : Ambient Weather Station Remote Sensor | **Updated** |
 
 Required: Please run Ambient Weather Station SmartThings SmartApp setup after installing these updated files.
 
