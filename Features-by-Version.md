@@ -5,8 +5,6 @@
 ## **V6.00** (Production)
 
 #### Features & Bug Fix:
-1. Units of measure corrected for display in the new ST Mobile Client app.
-2. Added definition metadata fields (vid and mmm) to Ambient Weather Console and Remote device tiles to correctly display **temperature** on the dashboard of the new ST Mobile Client.
 
   ### ST GitHub Settings for 6.00
 | Name | Value |
