@@ -4,6 +4,12 @@
 
 Hubitat Package Manager (Supported)
 
+Version 5.06 
+
+- Respect info and debug app preference settings for suppressing run-time log messages
+
+---
+
 Version 5.05
 
 - Reduce excessive info log messages
