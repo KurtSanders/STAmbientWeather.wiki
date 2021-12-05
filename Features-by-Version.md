@@ -1,12 +1,21 @@
 ## Change-log: Features by Version
 
-# Ambient Weather Station
+# Ambient Weather Station for Hubitat
 
-## **V6.00** (Production)
+Hubitat Package Manager (Supported)
+
+Version 5.05
+
+- Reduce excessive info log messages
+
+---
+
+## SmartThings (Legacy/Unsupported)
+## **V6.00** 
 
 #### Features & Bug Fix:
 
-  ### ST GitHub Settings for 6.00
+  ### ST GitHub Settings for 6.00 (Legacy)
 | Name | Value |
 |------|-------|
 |Owner | kurtsanders |
