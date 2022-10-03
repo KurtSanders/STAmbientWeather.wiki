@@ -4,6 +4,14 @@
 
 Hubitat Package Manager (Supported)
 
+Version 6.0.0 
+
+* Added sensor data from Ambient AQIN/CO2 Sensor to the HE Ambient Particulate Monitor device,
+* Added sensor data from Ambient Lightning Detector to HE Ambient Main Console Device,
+* Changed default run every from 5 to 15 mins to reduce event load on HE hub.
+* Removed all remnants of legacy code and detection logic to completely end support for the SmartThings version.
+
+---
 Version 5.06 
 
 - Respect info and debug app preference settings for suppressing run-time log messages
