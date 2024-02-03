@@ -1,8 +1,29 @@
 ## Change-log: Features by Version
 
 # Ambient Weather Station for Hubitat
+[Hubitat Package Manager](https://hubitatpackagemanager.hubitatcommunity.com/) (Supported)
 
-Hubitat Package Manager (Supported)
+Suite Version 6.2.0
+
+| Filename  | Type | Version  |  
+|---|---|---|
+| ambient-weather-station.groovy | Application | Version 6.2.0 | 
+| ambient-particulate-monitor.groovy | Device Driver | Version 6.2.0 | 
+| ambient-weather-station remote-sensor.groovy | Device Driver | Version 6.2.0 | 
+| ambient-weather-station.groovy | Device Driver | Version 6.2.0 |
+| AWS-Library | Library | Version 1.0.0 |
+ 
+### Notice, please fully test this new release before implmenting into your production hub. There are numerous major fixes & code changes implemented in this release.
+1. Upgraded logging capabilities and schedules in the app and device drivers.
+2. Improved installation GUI, fixed numerous issues with child device creation.
+3. Improved integration of new Ambient soil sensors and data.
+4. Added ability to rename child device labels in and outside of AWS app.
+5. Miscellaneous bug fixes and improvements.
+6. Implemented HE library/bundle for code optimization.
+7. Implemented synchronization of logging in child devices from the AWS parent app for improved troubleshooting and consistency of logging.
+8. Automatically remove old device data value states in all child devices from the AWS app after update which removes stale data states that might not be accurate after a user exits the AWS app.  A manual or auto refresh will re-populate the current device data states.
+
+---
 
 Suite Version 6.1.0
 
