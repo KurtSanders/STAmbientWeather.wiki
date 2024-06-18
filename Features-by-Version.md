@@ -3,6 +3,19 @@
 # Ambient Weather Station for Hubitat
 [Hubitat Package Manager](https://hubitatpackagemanager.hubitatcommunity.com/) (Supported)
 
+Suite Version 6.2.1
+
+| Filename  | Type | Version  |  
+|---|---|---|
+| ambient-weather-station.groovy | Application | Version 6.2.1 | 
+| ambient-particulate-monitor.groovy | Device Driver | Version 6.2.1 | 
+| ambient-weather-station remote-sensor.groovy | Device Driver | Version 6.2.1 | 
+| ambient-weather-station.groovy | Device Driver | Version 6.2.1 |
+| AWSLibrary | Library | Version 1.0.0 |
+ 
+### Bug Fix Only
+---
+
 Suite Version 6.2.0
 
 | Filename  | Type | Version  |  
