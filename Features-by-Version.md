@@ -13,7 +13,7 @@ Suite Version 6.2.1
 | ambient-weather-station.groovy | Device Driver | Version 6.2.1 |
 | AWSLibrary | Library | Version 1.0.0 |
  
-### Bug Fix Only
+* AWS Library Filename Change (Removed hyphen) - Bug Fix Only
 ---
 
 Suite Version 6.2.0
